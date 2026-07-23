@@ -5,10 +5,14 @@ A curated collection of useful resources I've discovered, including free certifi
 
 ## Contents
 
-- [AI Tools](ai_tools.md)
-- [Free Certifications]()
-- [Digital Forensics Tools and Resources]()
-- [Cyber Secuirty Tools and Resources]()
+---
 
+- [LaTeX](latex.md)
+- [AI Tools](ai_tools.md)
+- [Online Courses and Certifications](online_courses_and_certifications.md)
+- [Digital Forensics Tools and Resources](digital_forensics_tools_and_resources.md)
+- [Cyber Security/Networking Tools and Resources](cyber_secuirty_tools_and_resources.md)
+- [Other Online Repositories](other_online_repositories.md)
+- [Other online tools, curiosities or 'fun' resources](other_online_tools.md)
 
 ---
