@@ -5,10 +5,10 @@ A curated collection of useful resources I've discovered, including free certifi
 
 ## Contents
 
-- AI Tools
-- Free Certifications
-- Digital Forensics Tools and Resources
-- Cyber Secuirty Tools and Resources
+- [AI Tools](ai_tools.md)
+- [Free Certifications]()
+- [Digital Forensics Tools and Resources]()
+- [Cyber Secuirty Tools and Resources]()
 
 
 ---
