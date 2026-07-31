@@ -13,6 +13,7 @@
 - [IBM Skills Build](https://skillsbuild.org/)
 - [LinkedIn Learning](https://www.linkedin.com/learning/) *Free with student account
 - [LabEx](https://labex.io/) - Develop skills in Linux, DevOps, Cybersecurity, Programming, Data Science, and more
+- [OSSU Computer Science](https://github.com/ossu/computer-science)
 
 ---
 

@@ -16,9 +16,8 @@
 - [Codex](https://openai.com/codex/) - 
 - [GitHub Copilot](https://github.com/features/copilot) - AI pair programmer integrated into popular IDEs.
 - [Cursor](https://cursor.com/) - AI-first code editor built on VS Code.
-- [Windsurf](https://windsurf.com/) - AI-powered IDE for software development.
-- [Continue](https://www.continue.dev/) - Open-source AI coding assistant for VS Code and JetBrains.
-- [Codeium](https://codeium.com/) - Free AI code completion and chat.
+- [Devin](https://devin.ai/desktop/) - AI coding agent and software engineer that helps developer.
+
 
 ---
 
@@ -60,7 +59,7 @@
 - [NotebookLM](https://notebooklm.google/) - AI-powered notebook for analysing your documents and notes.
 - [Gamma](https://gamma.app/) - Generate presentations and documents with AI.
 - [Napkin AI](https://www.napkin.ai/) - Turn text into diagrams and visual explanations.
-- [Canva Magic Studio](https://www.canva.com/magic-studio/) - AI-powered design tools within Canva.
+- [Canva Magic Design](https://www.canva.com/magic-design/) - AI-powered design tools within Canva.
 
 ---
 

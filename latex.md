@@ -28,8 +28,7 @@
 - [Overleaf Templates](https://www.overleaf.com/latex/templates) - Thousands of professional templates.
 - [Awesome CV](https://github.com/posquit0/Awesome-CV) - Beautiful LaTeX CV template.
 - [AltaCV](https://github.com/liantze/AltaCV) - Modern CV template.
-- [Awesome Resume](https://github.com/posquit0/Awesome-CV) - Professional resume template.
-- [Academic Templates](https://www.latextemplates.com/) - Reports, theses, posters and dissertations.
+- [/Bibby LaTeX Templates](https://trybibby.com/latex-templates) - Reports, theses, posters and dissertations.
 
 ---
 

@@ -23,7 +23,7 @@
 
 ## Hashing
 - [HashMyFiles](https://www.nirsoft.net/utils/hash_my_files.html) - Calculate MD5, SHA1 and SHA256 hashes.
-- [HashCalc](https://www.slavasoft.com/hashcalc/) - File hash calculator.
+- [HashCalc](https://hashcalc.findmysoft.com/) - File hash calculator.
 - [QuickHash](https://quickhash-gui.org/) - Cross-platform hashing and verification.
 - [md5deep/hashdeep](https://github.com/jessek/hashdeep) - Recursive hashing for forensic investigations.
 
@@ -31,13 +31,13 @@
 
 ## Timeline Analysis
 - [Plaso](https://plaso.readthedocs.io/) - Super Timeline generation.
-- [log2timeline](https://github.com/log2timeline/plaso) - Event timeline analysis.
 
 ---
 
 ## Registry Analysis
-- [Registry Explorer](https://ericzimmerman.github.io/) - Windows Registry analysis.
-- [RECmd](https://ericzimmerman.github.io/) - Extract Registry information.
+- [RegRipper](https://github.com/keydet89/RegRipper3.0) *(Free)* - Extract forensic artifacts from Windows Registry hives.
+- [Regshot](https://github.com/Seabreg/Regshot) *(Free)* - Compare registry snapshots before and after system changes.
+- [Windows Registry Recovery - Mitec](https://www.mitec.cz/wp/mwrr/) *(Paid)* - Recover damaged or deleted Windows Registry hives.
 
 ---
 
@@ -59,8 +59,8 @@
 ---
 
 ## Malware Analysis Tools
-- IDA Pro
-- Ghidra
+- [IDA Pro](https://hex-rays.com/ida-pro/) *(Paid)* - Commercial disassembler and debugger for reverse engineering binaries.
+- [Ghidra](https://ghidra-sre.org/) *(Free)* - Open-source reverse engineering suite for analyzing malware and binaries.
 - [ANY.RUN](https://any.run/) - Interactive malware sandbox.
 - [VirusTotal](https://www.virustotal.com/) - Analyse suspicious files and URLs.
 - [Hybrid Analysis](https://www.hybrid-analysis.com/) - Malware analysis platform.
@@ -68,7 +68,6 @@
 ---
 
 ## Memory Analysis Tools
-- [Volatility](https://volatilityfoundation.org/) - Memory forensics framework.
-- [Volatility 3](https://github.com/volatilityfoundation/volatility3) - Latest version of Volatility.
+- [Volatility 3](https://github.com/volatilityfoundation/volatility3) - Memory forensics framework.
 
 ---

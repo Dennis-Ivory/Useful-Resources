@@ -19,7 +19,6 @@
 ---
 
 ## Learning Resources
-- [OSSU Computer Science](https://github.com/ossu/computer-science)
 - [Free Programming Books](https://github.com/EbookFoundation/free-programming-books)
 - [Public APIs](https://github.com/public-apis/public-apis)
 

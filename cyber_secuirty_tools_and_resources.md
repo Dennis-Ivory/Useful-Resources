@@ -4,7 +4,7 @@
 
 ## Vulnerability Scanning
 - [Nmap](https://nmap.org/)
-- [OpenVAS](https://www.greenbone.net/)
+- [OpenVAS](https://www.greenbone.net/en/)
 - [Nessus](https://www.tenable.com/products/nessus)
 
 ---
@@ -27,7 +27,6 @@
 - [MITRE ATT&CK](https://attack.mitre.org/)
 - [AbuseIPDB](https://www.abuseipdb.com/)
 - [AlienVault OTX](https://otx.alienvault.com/)
-- [VirusTotal](https://www.virustotal.com/)
 
 ---
 

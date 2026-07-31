@@ -29,9 +29,8 @@
 - [TinyWow](https://tinywow.com/) - PDF, video, image and other online tools to make your life easier
 - [Temp Mail](https://temp-mail.org/) - Temporary disposable email addresses.
 - [10 Minute Mail](https://10minutemail.com/) - Disposable email for signup
-- [FilePizza](https://file.pizza/) - Browser-to-browser file sharing without uploading to a server
 - [CloudConvert](https://cloudconvert.com/) - Convert between hundreds of file formats
-- [edClub](https://www.edclub.com/typingclub/courses) A good resrouces for learning to touch type, I would suggest starting with "Typing Jungle"
+- [edClub](https://www.edclub.com/typingclub/courses) A good resource for learning to touch type, I would suggest starting with "Typing Jungle"
 
 ## Electronics & Hardware
 - [Wokwi](https://wokwi.com/) - Online microcontroller simulator for experimenting with Arduino, ESP32, Raspberry Pi Pico and other embedded hardware projects.
@@ -57,6 +56,5 @@
 - [Neal.fun](https://neal.fun/) - Collection of interactive educational and fun web experiences.
 - [Little Alchemy 2](https://littlealchemy2.com/) - Combine elements to create new items.
 - [Quick, Draw!](https://quickdraw.withgoogle.com/) - AI guesses what you're drawing.
-- [Akinator](https://en.akinator.com/) - AI genie that guesses the character you're thinking of.
 
 ---

@@ -9,6 +9,7 @@ A curated collection of useful resources I've discovered, including free certifi
 
 - [LaTeX](latex.md)
 - [AI Tools](ai_tools.md)
+- [General Windows Software and Tools](windows_tools.md)
 - [Online Courses and Certifications](online_courses_and_certifications.md)
 - [Digital Forensics Tools and Resources](digital_forensics_tools_and_resources.md)
 - [Cyber Security/Networking Tools and Resources](cyber_secuirty_tools_and_resources.md)
