@@ -17,3 +17,9 @@ A curated collection of useful resources I've discovered, including free certifi
 - [Other online tools, curiosities or 'fun' resources](other_online_tools.md)
 
 ---
+
+## Disclaimer
+
+These resources are collected for informational and educational purposes only. I did not create any of these tools, resources, or content, and all intellectual property, trademark, and copyright rights remain with their original authors or owners.
+
+Please use these tools and resources responsibly, legally, and ethically. Some items listed here may be capable of misuse if handled irresponsibly, and you should only use them in accordance with applicable laws, licenses, and the permissions of the relevant systems and organisations.
