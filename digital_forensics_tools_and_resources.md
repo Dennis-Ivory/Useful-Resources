@@ -22,15 +22,15 @@
 ---
 
 ## Hashing
-- [HashMyFiles](https://www.nirsoft.net/utils/hash_my_files.html) - Calculate MD5, SHA1 and SHA256 hashes.
-- [HashCalc](https://hashcalc.findmysoft.com/) - File hash calculator.
-- [QuickHash](https://quickhash-gui.org/) - Cross-platform hashing and verification.
-- [md5deep/hashdeep](https://github.com/jessek/hashdeep) - Recursive hashing for forensic investigations.
+- [HashMyFiles](https://www.nirsoft.net/utils/hash_my_files.html) *(Free)* - Calculate MD5, SHA1 and SHA256 hashes.
+- [HashCalc](https://hashcalc.findmysoft.com/) *(Free)* - File hash calculator.
+- [QuickHash](https://quickhash-gui.org/) *(Free)* - Cross-platform hashing and verification.
+- [md5deep/hashdeep](https://github.com/jessek/hashdeep) *(Free, Open Source)* - Recursive hashing for forensic investigations.
 
 ---
 
 ## Timeline Analysis
-- [Plaso](https://plaso.readthedocs.io/) - Super Timeline generation.
+- [Plaso](https://plaso.readthedocs.io/) *(Free, Open Source)* - Super Timeline generation.
 
 ---
 
@@ -42,32 +42,32 @@
 ---
 
 ## Artifact Analysis
-- [Eric Zimmerman's Tools](https://ericzimmerman.github.io/) - Industry-standard Windows forensic utilities.
+- [Eric Zimmerman's Tools](https://ericzimmerman.github.io/) *(Free)* - Industry-standard Windows forensic utilities.
 
 ---
 
 ## Mobile Forensics
-- [ALEAPP](https://github.com/abrignoni/ALEAPP) - Android log extraction and analysis.
-- [iLEAPP](https://github.com/abrignoni/iLEAPP) - iOS forensic artifact parser.
+- [ALEAPP](https://github.com/abrignoni/ALEAPP) *(Free, Open Source)* - Android log extraction and analysis.
+- [iLEAPP](https://github.com/abrignoni/iLEAPP) *(Free, Open Source)* - iOS forensic artifact parser.
 
 ---
 
 ## Network Forensics
-- [Wireshark](https://www.wireshark.org/) - Network packet analysis.
-- [NetworkMiner](https://www.netresec.com/?page=NetworkMiner) - Network forensic analysis tool.
+- [Wireshark](https://www.wireshark.org/) *(Free, Open Source)* - Network packet analysis.
+- [NetworkMiner](https://www.netresec.com/?page=NetworkMiner) *(Free)* - Network forensic analysis tool.
 
 ---
 
 ## Malware Analysis Tools
 - [IDA Pro](https://hex-rays.com/ida-pro/) *(Paid)* - Commercial disassembler and debugger for reverse engineering binaries.
-- [Ghidra](https://ghidra-sre.org/) *(Free)* - Open-source reverse engineering suite for analyzing malware and binaries.
-- [ANY.RUN](https://any.run/) - Interactive malware sandbox.
-- [VirusTotal](https://www.virustotal.com/) - Analyse suspicious files and URLs.
-- [Hybrid Analysis](https://www.hybrid-analysis.com/) - Malware analysis platform.
+- [Ghidra](https://ghidra-sre.org/) *(Free, Open Source)* - Open-source reverse engineering suite for analyzing malware and binaries.
+- [ANY.RUN](https://any.run/) *(Freemium)* - Interactive malware sandbox.
+- [VirusTotal](https://www.virustotal.com/) *(Free/Paid)* - Analyse suspicious files and URLs.
+- [Hybrid Analysis](https://www.hybrid-analysis.com/) *(Free/Paid)* - Malware analysis platform.
 
 ---
 
 ## Memory Analysis Tools
-- [Volatility 3](https://github.com/volatilityfoundation/volatility3) - Memory forensics framework.
+- [Volatility 3](https://github.com/volatilityfoundation/volatility3) *(Free, Open Source)* - Memory forensics framework.
 
 ---
