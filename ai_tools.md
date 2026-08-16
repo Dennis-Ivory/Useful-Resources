@@ -12,6 +12,7 @@
 ---
 
 ## Coding & Development
+- [Agent QA](https://github.com/vostride/agent-qa) *(Source-available)* - Agentic QA harness for natural-language web and mobile regression testing, with persistent memory and CLI/MCP interfaces.
 - [Claude Code](https://claude.com/product/claude-code) *(Free/Paid)* - AI coding assistant for software development tasks from the terminal.
 - [Codex](https://openai.com/codex/) *(Paid)* - AI coding agent for software engineering tasks and code generation.
 - [GitHub Copilot](https://github.com/features/copilot) *(Paid)* - AI pair programmer integrated into popular IDEs.
