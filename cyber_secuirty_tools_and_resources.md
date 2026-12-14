@@ -41,6 +41,7 @@
 - [Have I been pwned](https://haveibeenpwned.com/) *(Free)* - Check whether your email or account has been exposed in data breaches.
 - [Namech_k](https://namechk.com/) *(Free)* - Search usernames across social platforms.
 - [IntelBase](https://intelbase.is/) *(Free)* - OSINT and intelligence gathering resources.
+- [UserSearch](https://usersearch.com/) *(Free/Paid)* - Username, email and phone research with public and premium data in one platform. Some username searches need no account; full access requires an account, and premium data is paid.
 - [Maltego](https://www.maltego.com/) *(Free/Paid)* - Visual link analysis and investigation tool.
 - [SpiderFoot](https://www.spiderfoot.net/) *(Free, Open Source)* - Automated OSINT collection and reconnaissance.
 - [Shodan](https://www.shodan.io/) *(Free/Paid)* - Search engine for internet-connected devices.
